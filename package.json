@@ -1,0 +1,26 @@
+{
+  "name": "keyboard-logger",
+  "version": "1.0.1",
+  "description": "Global keyboard logger that saves all keystrokes to a text file",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "install-deps": "npm install"
+  },
+  "keywords": [
+    "keyboard",
+    "logger",
+    "keystrokes",
+    "global",
+    "monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-global-key-listener": "^0.1.1",
+    "moment": "^2.29.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
